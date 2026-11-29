@@ -86,7 +86,7 @@
   .sec1_right .sub2 { justify-content: end; text-align: right; }
 
   /* sec2 About: 카드형 프로필 + 아코디언(안에 내용을 넣으면 타임라인으로 표시) */
-  .sec2_right { height: 300px; border: none; border-radius: 16px; margin-bottom: 14px; }
+  .sec2_right { height: 300px; border: none; border-radius: 16px; margin-bottom: 14px; background: url('../img/back.webp') 80% / cover no-repeat;}
   .sec2_right img { height: 100%; right: auto; left: 50%; transform: translateX(-50%); }
   .sec2_left { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; align-content: start; height: auto; }
   .sec2_con1, .sec2_con2 { display: contents; }
