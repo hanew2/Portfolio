@@ -72,7 +72,7 @@
   .sub { right: 5vw; bottom: 15%; } /* 원래대로 오른쪽 */
   .sub p:not(.sub_ko) { display: none; } /* 영문 3줄은 아래 sec1·배너와 겹쳐서 모바일에서는 숨김 */
   .sub .sub_ko { display: block; margin-top: 10px; font-family: var(--font-ko); font-size: 13px; line-height: 1.7; word-break: keep-all; }
-  .sec1_wrap { height: 100svh; min-height: 560px; justify-content: center; align-items: center; padding: 0 6vw; }
+  .sec1_wrap { height: 100svh; min-height: 560px; justify-content: center;}
   .sec1_left { flex: none; text-align: left; }
   .title_box { display: none; }
   .cursor { top: 62vh; right: 15vw; }
