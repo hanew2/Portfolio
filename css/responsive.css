@@ -46,6 +46,7 @@
   .main_wrap { padding: 0 6vw; }
   main h1 { font-size: 36px; margin-top: 88px; margin-bottom: 20px; }
   .sec2 { margin-top: 0; }
+  .sec2_wrap {background: none;}
   footer { margin-top: 72px; }
   .footer_wrap { padding: 0 6vw; }
 
